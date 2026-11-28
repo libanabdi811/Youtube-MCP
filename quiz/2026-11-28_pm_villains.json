@@ -1,0 +1,19 @@
+{
+ "title": "GTA QUIZ",
+ "card": "WHICH VILLAIN?",
+ "background": "bg/beach_strip_police.jpg",
+ "accent": [150, 60, 230], "card_bg": [20, 8, 35],
+ "intro": "8 GTA villains. Bet you can't name number 8.",
+ "outro": "Comment your answers!",
+ "voice": "am_michael", "speed": 1.25, "think": 0.9, "reveal": 1.0, "seed": 8642, "bpm": 120, "music_volume": 0.5,
+ "questions": [
+  {"answer": "Tenpenny", "clues": ["San Andreas", "C.R.A.S.H. boss", "Corrupt cop"]},
+  {"answer": "Devin Weston", "clues": ["GTA 5", "Greedy billionaire", "Locked in trunk"]},
+  {"answer": "Ricardo Diaz", "clues": ["Vice City", "Drug lord", "Tommy takes mansion"]},
+  {"answer": "Dimitri", "clues": ["GTA 4", "Russian mobster", "Betrays Niko"]},
+  {"answer": "Stretch", "clues": ["GTA 5", "Out of prison", "Joins the Ballas"]},
+  {"answer": "Sonny Forelli", "clues": ["Vice City", "Liberty mob boss", "Wants his money"]},
+  {"answer": "Darko Brevic", "clues": ["GTA 4", "War traitor", "Niko's revenge"]},
+  {"answer": "Jerry Martinez", "clues": ["Vice City Stories", "Army sergeant", "Frames Victor"]}
+ ]
+}

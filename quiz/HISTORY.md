@@ -49,3 +49,15 @@
 - Answers: Rhino, Faggio, Oppressor Mk II, Hydra, Infernus, Airboat (GTA 6, checked with WebSearch), Kuruma, Skimmer.
 - Reviewer agent: PASS first time (notes: "Pegassi" clue used twice; Airboat maybe easy for #6).
 - POSTED 2026-11-28 10:48 UK: https://www.youtube.com/watch?v=tqyXakns88Q (video ID tqyXakns88Q, v/2026-11-28_quiz_am_which_ride.mp4).
+- 2026-11-28 19:45 UK (vidIQ): tqyXakns88Q (rides) 131 views / 1 like / 0 comments / 16 vph in 9 h (0.8% eng) — weaker than characters;
+  TSJXgGXX63E 1,023 / 16 / 2 (35 vph, still best); aa9bZOmfP9I 701 / 8 / 0; PtSGW_AYH6M (games) 311 / 10 / 1 (3.5% eng, best like rate);
+  yULEZZz_Y-g 4 / 0 / 0 = still stuck (left up).
+  Improvements for this run: villains (people-based topic like the best-vph characters format, but a new type); hook and title both
+  point at "#8" (curiosity gap); new title pattern; purple look + beach background; 9 h gap since last upload.
+
+## 2026-11-28 PM (scheduled run) — "Only GTA Legends Know Villain #8 😈 #GTA #Shorts" — POSTED
+- Topic type: villains (guess the villain). Card "WHICH VILLAIN?", accent [150,60,230] / card_bg [20,8,35] (purple), background bg/beach_strip_police.jpg.
+  Config quiz/2026-11-28_pm_villains.json, seed 8642, bpm 120, 51.0 s. Hook: "8 GTA villains. Bet you can't name number 8."
+- Answers: Tenpenny, Devin Weston, Ricardo Diaz, Dimitri, Stretch, Sonny Forelli, Darko Brevic, Jerry Martinez.
+- Reviewer agent: PASS first time (note: Sonny Forelli maybe easier than Stretch).
+- POSTED 2026-11-28 19:48 UK: https://www.youtube.com/watch?v=eTwoGhdJIfQ (video ID eTwoGhdJIfQ, v/2026-11-28_quiz_pm_villains.mp4).
