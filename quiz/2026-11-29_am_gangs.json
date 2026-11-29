@@ -1,0 +1,19 @@
+{
+ "title": "GTA QUIZ",
+ "card": "WHICH GANG?",
+ "background": "bg/vice_sunset_classic_car.png",
+ "accent": [30, 190, 90], "card_bg": [8, 25, 15],
+ "intro": "8 GTA gangs. How many can you name?",
+ "outro": "Comment your answers!",
+ "voice": "am_michael", "speed": 1.25, "think": 0.9, "reveal": 1.0, "seed": 3371, "bpm": 108, "music_volume": 0.5,
+ "questions": [
+  {"answer": "Grove Street", "clues": ["San Andreas", "Green colours", "CJ's gang"]},
+  {"answer": "Ballas", "clues": ["San Andreas", "Purple colours", "Grove's rivals"]},
+  {"answer": "The Lost MC", "clues": ["GTA 4 and 5", "Biker gang", "Johnny's crew"]},
+  {"answer": "Triads", "clues": ["San Fierro", "Chinese crime", "Woozie's men"]},
+  {"answer": "Aztecas", "clues": ["San Andreas", "Turquoise colours", "Cesar's gang"]},
+  {"answer": "Haitians", "clues": ["Vice City", "Cubans' rivals", "Auntie Poulet"]},
+  {"answer": "Yardies", "clues": ["GTA 3", "Jamaican gang", "King Courtney"]},
+  {"answer": "Da Nang Boys", "clues": ["San Fierro", "Vietnamese gang", "Led by Snakehead"]}
+ ]
+}

@@ -61,3 +61,16 @@
 - Answers: Tenpenny, Devin Weston, Ricardo Diaz, Dimitri, Stretch, Sonny Forelli, Darko Brevic, Jerry Martinez.
 - Reviewer agent: PASS first time (note: Sonny Forelli maybe easier than Stretch).
 - POSTED 2026-11-28 19:48 UK: https://www.youtube.com/watch?v=eTwoGhdJIfQ (video ID eTwoGhdJIfQ, v/2026-11-28_quiz_pm_villains.mp4).
+- 2026-11-29 10:45 UK (vidIQ, 8 credits left after): eTwoGhdJIfQ (villains, "#8" hook) 1,028 views / 13 likes / 0 comments / 73 vph in 15 h (1.3% eng, outlier 2.2x) — best start since TSJXgGXX63E;
+  tqyXakns88Q (rides) 181 / 1 / 0 / 8 vph (weak); TSJXgGXX63E 1,277 / 27 / 2 / 29 vph (2.3% eng); aa9bZOmfP9I 736 / 9 / 0; PtSGW_AYH6M (games) 361 / 13 / 2 (4.2% eng, best like rate);
+  yULEZZz_Y-g 5 / 0 / 0 = still stuck (left up).
+  Lesson: people/groups beat objects (villains 73 vph vs rides 8 vph). Improvements for this run: gangs (people-based, new type);
+  every clue checked so none spells out its answer (Reviewer caught "Little Haiti"); description no longer names answers; honest question hook
+  instead of "nobody gets #8"; green look + vice sunset background; 15 h gap since last upload.
+
+## 2026-11-29 AM (scheduled run) — "GTA Gang Quiz: How Many Can You Get? 💀 #GTA #Shorts" — POSTED
+- Topic type: gangs (guess the gang). Card "WHICH GANG?", accent [30,190,90] / card_bg [8,25,15] (green), background bg/vice_sunset_classic_car.png.
+  Config quiz/2026-11-29_am_gangs.json, seed 3371, bpm 108, 49.9 s. Hook: "8 GTA gangs. How many can you name?"
+- Answers: Grove Street, Ballas, The Lost MC, Triads, Aztecas, Haitians, Yardies, Da Nang Boys.
+- Reviewer agent: FAIL first (Little Haiti clue gave away Haitians; description spoiled answers; title reused "#8" angle; hook "Nobody gets #8" was a fake claim) → all 4 fixed → PASS.
+- POSTED 2026-11-29 10:49 UK: https://www.youtube.com/watch?v=ycvr3aji6kA (video ID ycvr3aji6kA, v/2026-11-29_quiz_am_gangs.mp4).
