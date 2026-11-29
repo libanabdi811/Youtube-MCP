@@ -74,3 +74,13 @@
 - Answers: Grove Street, Ballas, The Lost MC, Triads, Aztecas, Haitians, Yardies, Da Nang Boys.
 - Reviewer agent: FAIL first (Little Haiti clue gave away Haitians; description spoiled answers; title reused "#8" angle; hook "Nobody gets #8" was a fake claim) → all 4 fixed → PASS.
 - POSTED 2026-11-29 10:49 UK: https://www.youtube.com/watch?v=ycvr3aji6kA (video ID ycvr3aji6kA, v/2026-11-29_quiz_am_gangs.mp4).
+- 2026-11-29 19:45 UK: performance check could not run — vidIQ had 8 credits (< 10) and the free returnyoutubedislikeapi.com fetch was blocked by an unanswered permission prompt. Used the 10:45 numbers: villains (people) 73 vph best, rides (objects) 8 vph weakest.
+  Improvements for this run: places (new type, tied to the GTA 6 map/Leonida which matches the channel name); 3 GTA 6 places for timeliness; title new pattern ("Know Your GTA Map?");
+  clues trimmed to 1–3 words to keep 51 s; blue look + ocean drive background; ~9 h gap since last upload.
+
+## 2026-11-29 PM (scheduled run) — "Know Your GTA Map? Name All 8 Places 🗺️ #GTA #Shorts" — POSTED
+- Topic type: places (guess the location). Card "WHERE AM I?", accent [20,150,240] / card_bg [8,18,40] (blue), background bg/neon_ocean_drive.jpg.
+  Config quiz/2026-11-29_pm_places.json, seed 6158, bpm 118, think 0.8, 51.2 s. Hook: "8 GTA places. Where am I? Go!"
+- Answers: Los Santos, Vice City, Liberty City, Las Venturas, San Fierro, Grassrivers, Port Gellhorn, Anywhere City.
+- Reviewer agent: PASS first time.
+- POSTED 2026-11-29 19:57 UK: https://www.youtube.com/watch?v=G3d378cKmig (video ID G3d378cKmig, v/2026-11-29_quiz_pm_places.mp4).

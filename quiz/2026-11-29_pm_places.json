@@ -1,0 +1,90 @@
+{
+ "title": "GTA QUIZ",
+ "card": "WHERE AM I?",
+ "background": "bg/neon_ocean_drive.jpg",
+ "accent": [
+  20,
+  150,
+  240
+ ],
+ "card_bg": [
+  8,
+  18,
+  40
+ ],
+ "intro": "8 GTA places. Where am I? Go!",
+ "outro": "Comment your answers!",
+ "voice": "am_michael",
+ "speed": 1.25,
+ "think": 0.8,
+ "reveal": 1.0,
+ "seed": 6158,
+ "bpm": 118,
+ "music_volume": 0.5,
+ "questions": [
+  {
+   "answer": "Los Santos",
+   "clues": [
+    "LA parody",
+    "Vinewood",
+    "Franklin's home"
+   ]
+  },
+  {
+   "answer": "Vice City",
+   "clues": [
+    "Miami parody",
+    "Tommy's empire",
+    "GTA 6 return"
+   ]
+  },
+  {
+   "answer": "Liberty City",
+   "clues": [
+    "New York parody",
+    "Niko's arrival",
+    "Happiness statue"
+   ]
+  },
+  {
+   "answer": "Las Venturas",
+   "clues": [
+    "Vegas parody",
+    "Desert casinos",
+    "Caligula's"
+   ]
+  },
+  {
+   "answer": "San Fierro",
+   "clues": [
+    "Bay Area parody",
+    "Steep hills",
+    "Gant Bridge"
+   ]
+  },
+  {
+   "answer": "Grassrivers",
+   "clues": [
+    "GTA 6 wetlands",
+    "Everglades parody",
+    "Gators"
+   ]
+  },
+  {
+   "answer": "Port Gellhorn",
+   "clues": [
+    "GTA 6 region",
+    "Faded beach town",
+    "Forgotten coast"
+   ]
+  },
+  {
+   "answer": "Anywhere City",
+   "clues": [
+    "GTA 2 setting",
+    "Retro-future",
+    "Zaibatsu turf"
+   ]
+  }
+ ]
+}
