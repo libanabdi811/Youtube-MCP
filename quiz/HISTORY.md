@@ -96,3 +96,13 @@
   but per the rules not published. Ready file: videos branch v/2026-11-30_quiz_am_gta6_cast.mp4. Do NOT reuse this set in a later run unless the owner says to post it.
 - Lesson: 3 clues that each wrap to 2 lines overflow the card. Keep at most 4 wrapped lines per card (clues ~13 characters or less fit on one line).
   Reviewer should check a still from EVERY question card.
+- 2026-11-30 19:45 UK: performance check could not run for the 3rd run in a row — vidIQ 8 credits (< 10) and the free returnyoutubedislikeapi.com WebFetch was blocked by an unanswered permission prompt. Used the 29 Nov 10:45 numbers.
+  Improvements for this run: heists (new topic type, a big fan favourite across GTA 5/Online/4); clues kept to ≤4 card lines (checked a still of every card, per the AM lesson);
+  new title pattern ("Spot the GTA Heist From 3 Tiny Clues"); red look + beach strip background; no GTA 6 claims to get wrong; ~24 h gap since last upload.
+
+## 2026-11-30 PM (scheduled run) — "Spot the GTA Heist From 3 Tiny Clues 💰 #GTA #Shorts" — POSTED
+- Topic type: heists (guess the heist). Card "WHICH HEIST?", accent [225,35,35] / card_bg [35,8,8] (red), background bg/beach_strip_police.jpg.
+  Config quiz/2026-11-30_pm_heists.json, seed 7713, bpm 114, think 0.8, 48.9 s. Hook: "8 GTA heists. Can you name them all?"
+- Answers: Cayo Perico, Casino Heist, Jewel Store Job, The Big Score, Fleeca Job, Paleto Score, Doomsday Heist, 3 Leaf Clover (GTA 4 "Three Leaf Clover").
+- Reviewer agent: FAIL first (title "Pulled Every GTA Heist? Prove It" copied the question+dare pattern of the last titles) → title changed → PASS. All facts, all 8 card stills OK.
+- POSTED 2026-11-30 19:53 UK: https://www.youtube.com/watch?v=-HCcaBUYnMg (video ID -HCcaBUYnMg, v/2026-11-30_quiz_pm_heists.mp4).

@@ -1,0 +1,26 @@
+{
+ "title": "GTA QUIZ",
+ "card": "WHICH HEIST?",
+ "background": "bg/beach_strip_police.jpg",
+ "accent": [225, 35, 35],
+ "card_bg": [35, 8, 8],
+ "intro": "8 GTA heists. Can you name them all?",
+ "outro": "Comment your answers!",
+ "voice": "am_michael",
+ "speed": 1.25,
+ "think": 0.8,
+ "reveal": 1.0,
+ "seed": 7713,
+ "bpm": 114,
+ "music_volume": 0.5,
+ "questions": [
+  {"answer": "Cayo Perico", "clues": ["Island raid", "El Rubio", "Kosatka sub"]},
+  {"answer": "Casino Heist", "clues": ["Arcade front", "Big Con", "Georgina Cheng"]},
+  {"answer": "Jewel Store Job", "clues": ["Vangelico", "Knockout gas", "First V heist"]},
+  {"answer": "The Big Score", "clues": ["Gold bullion", "Last V heist", "Union Depository"]},
+  {"answer": "Fleeca Job", "clues": ["Duo heist", "Highway bank", "Online opener"]},
+  {"answer": "Paleto Score", "clues": ["Small-town bank", "Heavy armor", "With Chef"]},
+  {"answer": "Doomsday Heist", "clues": ["Avon Hertz", "Rogue AI", "Facility base"]},
+  {"answer": "3 Leaf Clover", "clues": ["GTA 4 bank job", "McReary crew", "Bank of Liberty"]}
+ ]
+}
