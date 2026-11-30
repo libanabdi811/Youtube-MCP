@@ -1,0 +1,90 @@
+{
+ "title": "GTA 6 QUIZ",
+ "card": "WHO IS IT?",
+ "background": "bg/neon_motel_red_car.jpg",
+ "accent": [
+  245,
+  185,
+  20
+ ],
+ "card_bg": [
+  32,
+  22,
+  4
+ ],
+ "intro": "8 GTA 6 characters. How many do you know?",
+ "outro": "Comment your answers!",
+ "voice": "am_michael",
+ "speed": 1.25,
+ "think": 0.8,
+ "reveal": 1.0,
+ "seed": 4729,
+ "bpm": 110,
+ "music_volume": 0.5,
+ "questions": [
+  {
+   "answer": "Lucia",
+   "clues": [
+    "Female lead",
+    "Out of prison",
+    "Jason's partner"
+   ]
+  },
+  {
+   "answer": "Jason",
+   "clues": [
+    "Male lead",
+    "Ex-Army",
+    "Lucia's partner"
+   ]
+  },
+  {
+   "answer": "Cal",
+   "clues": [
+    "Stay-at-home",
+    "Conspiracy theorist",
+    "Jason's buddy"
+   ]
+  },
+  {
+   "answer": "Boobie Ike",
+   "clues": [
+    "Club owner",
+    "Local legend",
+    "Only Raw Records"
+   ]
+  },
+  {
+   "answer": "Real Dimez",
+   "clues": [
+    "Rap duo",
+    "Viral online",
+    "Bae-Luxe and Roxy"
+   ]
+  },
+  {
+   "answer": "Raul Bautista",
+   "clues": [
+    "Charming veteran",
+    "Seeks new talent",
+    "Bank robber"
+   ]
+  },
+  {
+   "answer": "Brian Heder",
+   "clues": [
+    "Keys old-timer",
+    "Drug runner",
+    "Jason's landlord"
+   ]
+  },
+  {
+   "answer": "Dre'Quan",
+   "clues": [
+    "Born hustler",
+    "Aspiring mogul",
+    "Signed Real Dimez"
+   ]
+  }
+ ]
+}

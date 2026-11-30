@@ -84,3 +84,15 @@
 - Answers: Los Santos, Vice City, Liberty City, Las Venturas, San Fierro, Grassrivers, Port Gellhorn, Anywhere City.
 - Reviewer agent: PASS first time.
 - POSTED 2026-11-29 19:57 UK: https://www.youtube.com/watch?v=G3d378cKmig (video ID G3d378cKmig, v/2026-11-29_quiz_pm_places.mp4).
+- 2026-11-30 10:45 UK: performance check could not run — vidIQ 8 credits (< 10) and the free returnyoutubedislikeapi.com fetch was again blocked by an unanswered WebFetch permission prompt. Used the 29 Nov 10:45 numbers (people topics best).
+  Improvements for this run: timely GTA 6 cast topic (people-based, the best format; game out 11 days); new title pattern ("Who's Who in GTA 6? Test Yourself");
+  new yellow look + motel background + "WHO IS IT?" card; 15 h gap since last upload.
+
+## 2026-11-30 AM (scheduled run) — "Who's Who in GTA 6? Test Yourself 🌴 #GTA #Shorts" — NOT POSTED (Reviewer did not PASS within 2 rounds)
+- Topic type: GTA 6 characters (cast from Rockstar's May 2025 bios). Card "WHO IS IT?", title pill "GTA 6 QUIZ", accent [245,185,20] / card_bg [32,22,4] (yellow),
+  background bg/neon_motel_red_car.jpg. Config quiz/2026-11-30_am_gta6_cast.json, seed 4729, bpm 110, 50.0 s.
+- Answers: Lucia, Jason, Cal, Boobie Ike, Real Dimez, Raul Bautista, Brian Heder, Dre'Quan. All facts confirmed by Reviewer (rockstargames.com/VI/*).
+- Reviewer: round 1 FAIL (Q8 card text cut off) → fixed; round 2 FAIL (Q4 Boobie Ike card cut off, missed in round 1) → fixed in a 3rd render and checked by the Lead (all 8 cards fit),
+  but per the rules not published. Ready file: videos branch v/2026-11-30_quiz_am_gta6_cast.mp4. Do NOT reuse this set in a later run unless the owner says to post it.
+- Lesson: 3 clues that each wrap to 2 lines overflow the card. Keep at most 4 wrapped lines per card (clues ~13 characters or less fit on one line).
+  Reviewer should check a still from EVERY question card.
