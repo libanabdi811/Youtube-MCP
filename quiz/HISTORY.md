@@ -135,5 +135,5 @@
 - Answers: Simeon, Madrazo, Ryder, Little Jacob, Avery, Mike Toreno, Ray Machowski, Marty Chonks.
 - Analyst changes applied: people topic (after heists); "#8" curiosity title with a new noun (like villains eTwoGhdJIfQ, best measured recent 73 vph); honest hook naming #8 (~3 s).
 - Reviewer agent: PASS first time (notes: Toreno maybe easier than Avery; hook ends ~3.5 s).
-- POSTED 2026-12-01 11:12 UK: https://www.youtube.com/watch?v=g0dKgFVxbaQ (video ID g0dKgFVxbaQ, v/2026-12-01_quiz_am_mission_givers.mp4).
+- POSTED 2026-12-01 10:57 UK: https://www.youtube.com/watch?v=g0dKgFVxbaQ (video ID g0dKgFVxbaQ, v/2026-12-01_quiz_am_mission_givers.mp4).
 - Data problem: 4th run with NO DATA (vidIQ 8 credits < 10; returnyoutubedislikeapi.com WebFetch blocked by unanswered permission prompt). Owner asked to allow that domain or top up vidIQ credits.
