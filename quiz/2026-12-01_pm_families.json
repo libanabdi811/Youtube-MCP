@@ -1,0 +1,90 @@
+{
+ "title": "GTA QUIZ",
+ "card": "WHO'S RELATED?",
+ "background": "bg/neon_ocean_drive.jpg",
+ "accent": [
+  235,
+  60,
+  170
+ ],
+ "card_bg": [
+  35,
+  6,
+  28
+ ],
+ "intro": "GTA families! How many can you match?",
+ "outro": "Comment your answers!",
+ "voice": "am_michael",
+ "speed": 1.25,
+ "think": 0.85,
+ "reveal": 1.05,
+ "seed": 6421,
+ "bpm": 122,
+ "music_volume": 0.5,
+ "questions": [
+  {
+   "answer": "Amanda",
+   "clues": [
+    "Big spender",
+    "Tennis fling",
+    "Mike's wife"
+   ]
+  },
+  {
+   "answer": "Jimmy",
+   "clues": [
+    "Video gamer",
+    "Lazy slacker",
+    "Michael's son"
+   ]
+  },
+  {
+   "answer": "Tracey",
+   "clues": [
+    "Yacht party",
+    "Fame or Shame",
+    "Jimmy's sis"
+   ]
+  },
+  {
+   "answer": "Kendl",
+   "clues": [
+    "Grove Street",
+    "Dates Cesar",
+    "CJ's sister"
+   ]
+  },
+  {
+   "answer": "Mallorie",
+   "clues": [
+    "Puerto Rican",
+    "Taxi depot",
+    "Roman's girl"
+   ]
+  },
+  {
+   "answer": "Kate McReary",
+   "clues": [
+    "Irish family",
+    "Niko's date",
+    "Packie's sis"
+   ]
+  },
+  {
+   "answer": "Mrs. Philips",
+   "clues": [
+    "No insurance",
+    "Wants pills",
+    "Trevor's mom"
+   ]
+  },
+  {
+   "answer": "Beverly Johnson",
+   "clues": [
+    "Ballas hit",
+    "Drive-by shot",
+    "CJ's mother"
+   ]
+  }
+ ]
+}

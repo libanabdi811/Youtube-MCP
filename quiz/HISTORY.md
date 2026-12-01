@@ -137,3 +137,31 @@
 - Reviewer agent: PASS first time (notes: Toreno maybe easier than Avery; hook ends ~3.5 s).
 - POSTED 2026-12-01 10:57 UK: https://www.youtube.com/watch?v=g0dKgFVxbaQ (video ID g0dKgFVxbaQ, v/2026-12-01_quiz_am_mission_givers.mp4).
 - Data problem: 4th run with NO DATA (vidIQ 8 credits < 10; returnyoutubedislikeapi.com WebFetch blocked by unanswered permission prompt). Owner asked to allow that domain or top up vidIQ credits.
+- 2026-12-01 19:41 UK (Analyst): NO DATA, the 5th run in a row. vidIQ has 8 credits (< 10; it renews 18 Dec). The free returnyoutubedislikeapi.com WebFetch was blocked again
+  because a permission prompt was not answered. The numbers below are the last trusted ones in HISTORY.md, not measured now. The table covers the last 72 h plus the STUCK video.
+  | ID | topic | h since post | views | vph | likes | comments | label |
+  | g0dKgFVxbaQ | mission givers (people), latest | 8.7 | NO DATA (never measured) | – | – | – | NO DATA |
+  | -HCcaBUYnMg | heists (objects/events) | 23.8 | NO DATA (never measured) | – | – | – | NO DATA |
+  | G3d378cKmig | places (objects) | 47.7 | NO DATA (never measured) | – | – | – | NO DATA |
+  | ycvr3aji6kA | gangs (people) | 56.9 | NO DATA (never measured) | – | – | – | NO DATA |
+  | eTwoGhdJIfQ | villains (people) | 71.9 | NO DATA (last 1,028 @15 h) | last 73 | last 13 | last 0 | NO DATA (was STRONG) |
+  | yULEZZz_Y-g | characters pt 3 (people) | ~95.9 | NO DATA (last 5 @39 h) | last ~0.1 | last 0 | last 0 | NO DATA (was STUCK; leave up, check Studio > Content > Restrictions) |
+  Reference, older than 72 h: TSJXgGXX63E (characters, "Can You Name All 8 GTA Characters?", AM) is the best ever, 270 vph peak; tqyXakns88Q (rides) was LOW at 185 views.
+  Diagnosis for g0dKgFVxbaQ (suspected, not measured): it already matches the best videos on topic type (people), length (49 s), look rotation and upload gap (15 h). AM vs PM is not a cause (TSJXgGXX63E was AM).
+  The 2 variables most likely to hold it back: (a) the noun. "Mission Boss" is a niche term a casual scroller won't recognise at once, unlike "Villain" or "Characters", and 2 answers are very deep cuts (Ray Machowski, Marty Chonks).
+  (b) The hook ended about 3.5 s in, over the 3 s target. Same NO DATA caveat for heists/places: objects topics trailed people topics whenever they were measured.
+  KEEP/DROP for last run's improvements (people topic; "#8 Is a Deep Cut" curiosity title; honest hook naming #8): all UNCLEAR (no data). People topics stay the default because they are the last measured winners (villains 73, characters 270 vs rides 8).
+  Writer must, this run: (1) Pick a people topic with an everyday noun that differs from mission givers: protagonists' families and partners (e.g. Amanda, Jimmy, Tracey, Kate McReary, Kendl, Mallorie). Card e.g. "WHOSE FAMILY?". Use no character from earlier sets (Roman, Lamar, Sweet, etc.).
+  Make answers 1–3 household names. "Who said it?" quotes are allowed only if every quote is verified word for word and fits the 13-character clue limit.
+  (2) Title in the question form of the best video TSJXgGXX63E, but with a new verb and no "#8 Is", "From 3 Clues" or "Name All 8". Example: "Can You Match These 8 GTA Families? 👨‍👩‍👧 #GTA #Shorts" (≤55 chars).
+  (3) The spoken hook must end before 3.0 s and say the topic noun first, e.g. "8 GTA families. How many can you match?". Keep it honest, with no "nobody gets it" claims.
+  Fix for data: the owner should allow returnyoutubedislikeapi.com in WebFetch permissions (records exist since 05:18) or add ≥2 vidIQ credits.
+
+## 2026-12-01 PM (scheduled run, team: Analyst → Writer → Producer → Reviewer → Lead publish) — "Can You Match These 8 GTA Families? 👪 #GTA #Shorts" — POSTED
+- Topic type: families & partners (people, "who's related?"). Card "WHO'S RELATED?", accent [235,60,170] / card_bg [35,6,28] (magenta), background bg/neon_ocean_drive.jpg.
+  Config quiz/2026-12-01_pm_families.json, seed 6421, bpm 122, speed 1.25, think 0.85, reveal 1.05, 47.6 s. Hook: "GTA families! How many can you match?" (~3.0 s).
+- Answers: Amanda, Jimmy, Tracey, Kendl, Mallorie, Kate McReary, Mrs. Philips, Beverly Johnson.
+- Analyst changes applied: people topic with an everyday noun ("families" instead of niche "mission boss"); question-form title like TSJXgGXX63E with a new verb ("Match"); hook says the noun first and ends by ~3 s.
+- Reviewer agent: FAIL first (Q8 Mrs. Philips too easy via "Trevor's mom") → swapped Q7/Q8 so Beverly Johnson is HOPELESS → PASS.
+- POSTED 2026-12-01 19:59 UK: https://www.youtube.com/watch?v=dpVkSalThqE (video ID dpVkSalThqE, v/2026-12-01_quiz_pm_families.mp4).
+- Data problem: 5th run with NO DATA (vidIQ 8 credits; returnyoutubedislikeapi.com WebFetch blocked by unanswered permission prompt; the Publisher's tracking fetch was skipped for the same reason).
