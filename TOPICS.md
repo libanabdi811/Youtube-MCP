@@ -150,3 +150,12 @@ Ideas next run (19 Nov = LAUNCH DAY): launch-day reaction skits; real critic sco
 - PtSGW_AYH6M "Can You Name These 8 GTA Games?" (which game, 55 s): 287 views, 15 h, 19 vph, 3.1 likes/100 (best like rate), 0 comments.
 - yULEZZz_Y-g "Can You Name These 8 GTA Characters?" (Who am I? 3, 51 s): 4 views, 13 h, 0.3 vph — stuck (posted 1 h 47 min after PtSGW; near-duplicate title/look). Leave up, don't repost.
 - Takeaways: quiz format works (~50 s beats 69 s); characters reach most, games quiz gets more likes per viewer; space uploads 8 h+, vary title and look (QUIZ_RUNBOOK v4).
+
+## Hook + title plan for the 2026-12-01 AM quiz Short (viral-hooks-and-titles, 01 Dec, ranked by hand: vidIQ had 8 credits)
+- Topic: which GTA game from 3 clues (best like rate so far: PtSGW_AYH6M 4.2%), NEW set: GTA 6, GTA Online, VC Stories, LC Stories,
+  Lost and Damned, Ballad Gay Tony, GTA 2, GTA Advance (easiest first). Not used before; differs from last video (heists).
+- On-screen hook (2 lines): "GTA 2 to GTA 6." / "Name all 8 games!"
+- Title (52 chars, formula: span/list): "From GTA 2 to GTA 6: Name All 8 Games 🎮 #GTA #Shorts"
+- Backups: "POV: You Played Every GTA Before GTA 6 🎮 #GTA #Shorts" (POV) / "GTA 6 Is the Easy One. Name All 8 Games 🎮 #GTA #Shorts" (curiosity)
+- Thumbnail text: "NAME ALL 8?" Tags: GTA 6, GTA quiz, GTA games, GTA 2, Vice City Stories, GTA Online, gaming quiz, shorts
+- Why: names the newest and an old-school game in one line (wide age range + search terms), clear promise, honest; new pattern vs last 3 titles.

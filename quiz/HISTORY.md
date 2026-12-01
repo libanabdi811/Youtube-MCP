@@ -106,3 +106,4 @@
 - Answers: Cayo Perico, Casino Heist, Jewel Store Job, The Big Score, Fleeca Job, Paleto Score, Doomsday Heist, 3 Leaf Clover (GTA 4 "Three Leaf Clover").
 - Reviewer agent: FAIL first (title "Pulled Every GTA Heist? Prove It" copied the question+dare pattern of the last titles) → title changed → PASS. All facts, all 8 card stills OK.
 - POSTED 2026-11-30 19:53 UK: https://www.youtube.com/watch?v=-HCcaBUYnMg (video ID -HCcaBUYnMg, v/2026-11-30_quiz_pm_heists.mp4).
+- NEXT RUN PLAN (01 Dec AM, from viral-hooks-and-titles): which-game topic with a new set and title "From GTA 2 to GTA 6: Name All 8 Games 🎮 #GTA #Shorts" — details in TOPICS.md. Check each clue as usual.
