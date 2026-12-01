@@ -1,0 +1,26 @@
+{
+ "title": "GTA QUIZ",
+ "card": "WHO HIRED YOU?",
+ "background": "bg/vice_sunset_classic_car.png",
+ "accent": [20, 200, 190],
+ "card_bg": [4, 28, 30],
+ "intro": "8 GTA mission bosses. Number 8 is a deep cut.",
+ "outro": "Comment your answers!",
+ "voice": "am_michael",
+ "speed": 1.25,
+ "think": 0.85,
+ "reveal": 1.05,
+ "seed": 2958,
+ "bpm": 104,
+ "music_volume": 0.5,
+ "questions": [
+  {"answer": "Simeon", "clues": ["Car dealer", "Repo jobs", "Armenian boss"]},
+  {"answer": "Madrazo", "clues": ["Cartel boss", "Wrecked house", "Wife Patricia"]},
+  {"answer": "Ryder", "clues": ["Pizza robbery", "Gun raids", "Grove traitor"]},
+  {"answer": "Little Jacob", "clues": ["GTA 4 Rasta", "Thick accent", "Niko's friend"]},
+  {"answer": "Avery", "clues": ["Real estate", "Cowboy hat", "Texan tycoon"]},
+  {"answer": "Mike Toreno", "clues": ["Thought dead", "Buy airfield", "Govt agent"]},
+  {"answer": "Ray Machowski", "clues": ["Off to Miami", "Dirty cop", "Park toilet"]},
+  {"answer": "Marty Chonks", "clues": ["Portland boss", "Serial killer", "Dog food firm"]}
+ ]
+}

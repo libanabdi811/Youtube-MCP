@@ -109,3 +109,31 @@
 - NEXT RUN PLAN (01 Dec AM, from viral-hooks-and-titles): which-game topic with a new set and title "From GTA 2 to GTA 6: Name All 8 Games 🎮 #GTA #Shorts" — details in TOPICS.md. Check each clue as usual. Only a suggestion: the Analyst's changes win (its 1 Dec dry run found people topics beat objects like games, so a people topic is likely better).
 - 2026-12-01 05:18 UK (Analyst dry run, quiz/TEAM.md test): vidIQ 8 credits; free API reachable but had no records yet for ycvr3aji6kA,
   G3d378cKmig, -HCcaBUYnMg (returned 0 = NO DATA; records now created, should fill in) and a stale 169 for eTwoGhdJIfQ. tqyXakns88Q 185 views / 1 like (LOW).
+- 2026-12-01 10:45 UK (Analyst): NO DATA, the 4th run in a row. vidIQ has 8 credits (< 10; it renews 18 Dec). Every free returnyoutubedislikeapi.com WebFetch (all 7 IDs) was blocked
+  because a permission prompt was not answered. The numbers below are the last trusted ones in HISTORY.md, not measured now.
+  | ID | topic | h since post | views | vph | likes | comments | label |
+  | eTwoGhdJIfQ | villains (people) | 62.9 | NO DATA (last 1,028 @15 h) | last 73 | last 13 | last 0 | NO DATA (was STRONG) |
+  | ycvr3aji6kA | gangs (people) | 47.9 | NO DATA (never measured) | – | – | – | NO DATA |
+  | G3d378cKmig | places (objects) | 38.8 | NO DATA (never measured) | – | – | – | NO DATA |
+  | -HCcaBUYnMg | heists (objects/events) | 14.8 | NO DATA (never measured) | – | – | – | NO DATA |
+  | tqyXakns88Q | rides (objects) | 71.9 | NO DATA (last 185 @66.5 h) | last 2.8 | last 1 | last 0 | NO DATA (was LOW) |
+  | yULEZZz_Y-g | characters pt 3 (people) | ~86.9 | NO DATA (last 5 @39 h) | last ~0.1 | last 0 | last 0 | NO DATA (was STUCK; leave up, check Studio > Content > Restrictions) |
+  | TSJXgGXX63E | characters pt 2 (people), best | ~95.4 | NO DATA (last 1,277 @47 h) | last 29 (peak 270) | last 27 | last 2 | NO DATA (best ever) |
+  Diagnosis (suspected, not measured): for -HCcaBUYnMg (heists, latest), the topic type is objects/events. Every measured object topic trailed the people topics
+  (rides 8 vph vs villains 73, characters 270 peak). The title "Spot the GTA Heist From 3 Tiny Clues" uses the same "...From 3 Clues" pattern as rides (tqyXakns88Q, LOW).
+  For tqyXakns88Q (LOW): objects topic + "Guess the ... From 3 Clues" title. The AM slot is not the cause (TSJXgGXX63E was AM). yULEZZz_Y-g STUCK: cause unchanged (spacing/duplicate title+look).
+  KEEP/DROP for last run's improvements (heists; ≤4 card lines; "Spot the ... From 3 Tiny Clues" title; red + beach strip; ~24 h gap): all UNCLEAR (no data).
+  The ≤4-card-lines rule stays as a hard rule anyway (it is a fit fix, not a growth bet).
+  Writer must, this run: (1) pick a people topic (e.g. mission givers or "who said it?"). It must not be objects/events, and it must not repeat any character set already used or the unposted GTA 6 cast set.
+  (2) Make the title a "#8" curiosity title like villains eTwoGhdJIfQ (73 vph, last measured best; not in the last 3 titles) with a new noun. No "From 3 Clues" and no "Name All 8".
+  (3) Write an honest spoken hook under 3 s that names number 8 and matches the title (like "Bet you can't name number 8"). No "nobody gets it" claims.
+  Fix for data: the owner should allow returnyoutubedislikeapi.com in WebFetch permissions (records already exist since 05:18) or add ≥2 vidIQ credits.
+
+## 2026-12-01 AM (scheduled run, team: Analyst → Writer → Producer → Reviewer → Lead publish) — "GTA Mission Boss #8 Is a Deep Cut 💼 #GTA #Shorts" — POSTED
+- Topic type: mission givers (people, "who hired you?"). Card "WHO HIRED YOU?", accent [20,200,190] / card_bg [4,28,30] (teal), background bg/vice_sunset_classic_car.png.
+  Config quiz/2026-12-01_am_mission_givers.json, seed 2958, bpm 104, speed 1.25, think 0.85, reveal 1.05, 49.4 s. Hook: "8 GTA mission bosses. Number 8 is a deep cut."
+- Answers: Simeon, Madrazo, Ryder, Little Jacob, Avery, Mike Toreno, Ray Machowski, Marty Chonks.
+- Analyst changes applied: people topic (after heists); "#8" curiosity title with a new noun (like villains eTwoGhdJIfQ, best measured recent 73 vph); honest hook naming #8 (~3 s).
+- Reviewer agent: PASS first time (notes: Toreno maybe easier than Avery; hook ends ~3.5 s).
+- POSTED 2026-12-01 11:12 UK: https://www.youtube.com/watch?v=g0dKgFVxbaQ (video ID g0dKgFVxbaQ, v/2026-12-01_quiz_am_mission_givers.mp4).
+- Data problem: 4th run with NO DATA (vidIQ 8 credits < 10; returnyoutubedislikeapi.com WebFetch blocked by unanswered permission prompt). Owner asked to allow that domain or top up vidIQ credits.
