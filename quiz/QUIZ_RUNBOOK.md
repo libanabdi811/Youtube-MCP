@@ -90,6 +90,9 @@ guess the vehicle/weapon type from clues, GTA 6 facts (only things Rockstar or m
   If the Reviewer still fails it after one fix, do NOT post: tell the owner what is wrong.
 
 ## Team (each scheduled run)
+- Since 1 Dec 2026 (owner's request: an agent for each job, and every video reviewed so low views lead to changes):
+  run the five agents in quiz/TEAM.md — Analyst → Writer → Producer → Reviewer → Publisher — with the Lead only
+  coordinating. TEAM.md wins where it is more detailed than the lines below.
 - Lead (the run itself): performance check, picks the topic, writes the config, renders, uploads, records history.
 - Reviewer: a SEPARATE agent (Agent tool, general-purpose) that has not seen the writing. Give it the config JSON path, the MP4 path,
   the proposed title/description and this runbook. It must: check every clue and answer is true (WebSearch anything about GTA 6 or
