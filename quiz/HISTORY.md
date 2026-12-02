@@ -165,3 +165,8 @@
 - Reviewer agent: FAIL first (Q8 Mrs. Philips too easy via "Trevor's mom") → swapped Q7/Q8 so Beverly Johnson is HOPELESS → PASS.
 - POSTED 2026-12-01 19:59 UK: https://www.youtube.com/watch?v=dpVkSalThqE (video ID dpVkSalThqE, v/2026-12-01_quiz_pm_families.mp4).
 - Data problem: 5th run with NO DATA (vidIQ 8 credits; returnyoutubedislikeapi.com WebFetch blocked by unanswered permission prompt; the Publisher's tracking fetch was skipped for the same reason).
+
+## 2026-12-02 ~00:30 UK (owner asked in chat for a full video to watch) — radio stations quiz — NOT POSTED (preview for the owner)
+- Topic type: radio stations (objects). Card "WHICH STATION?", accent [150,210,30] / card_bg [20,28,4] (lime), background bg/neon_motel_red_car.jpg. Config quiz/2026-12-02_preview_radio.json, seed 8113, 49.2 s.
+- Answers: Non-Stop-Pop, Flash FM, V-Rock, K-DST, Emotion 98.3, Radio X, Liberty Rock, Head Radio. Also a version with an 8 s free promo intro in front (57 s, too long for the quiz format).
+- Not reviewed by the Reviewer agent and not posted. Do not reuse this set in a scheduled run unless the owner asks to post it (then run the Reviewer first).

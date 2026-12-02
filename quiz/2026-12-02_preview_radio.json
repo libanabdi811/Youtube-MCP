@@ -1,0 +1,26 @@
+{
+ "title": "GTA QUIZ",
+ "card": "WHICH STATION?",
+ "background": "bg/neon_motel_red_car.jpg",
+ "accent": [150, 210, 30],
+ "card_bg": [20, 28, 4],
+ "intro": "8 GTA radio stations. Can you name them?",
+ "outro": "Comment your answers!",
+ "voice": "am_michael",
+ "speed": 1.25,
+ "think": 0.85,
+ "reveal": 1.05,
+ "seed": 8113,
+ "bpm": 118,
+ "music_volume": 0.5,
+ "questions": [
+  {"answer": "Non-Stop-Pop", "clues": ["GTA 5 station", "Pop hits", "Cara hosts"]},
+  {"answer": "Flash FM", "clues": ["Vice City", "80s pop", "Toni hosts"]},
+  {"answer": "V-Rock", "clues": ["Vice City", "Heavy metal", "Lazlow hosts"]},
+  {"answer": "K-DST", "clues": ["San Andreas", "Classic rock", "The Dust"]},
+  {"answer": "Emotion 98.3", "clues": ["Vice City", "Love ballads", "Fernando DJ"]},
+  {"answer": "Radio X", "clues": ["San Andreas", "Alt rock", "Sage hosts"]},
+  {"answer": "Liberty Rock", "clues": ["GTA 4 station", "Guitar anthem", "Iggy Pop DJ"]},
+  {"answer": "Head Radio", "clues": ["GTA 3 station", "Pop and rock", "Michael Hunt"]}
+ ]
+}
