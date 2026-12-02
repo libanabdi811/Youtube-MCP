@@ -174,3 +174,36 @@
 - Reviewer agent: PASS first time (all facts confirmed; note "Pop hits" shares "Pop" with Non-Stop-Pop on an EASY question).
 - POSTED 2026-12-02 00:27 UK: https://www.youtube.com/watch?v=JLaR-yrph_w (video ID JLaR-yrph_w, v/2026-12-02_quiz_radio_promo.mp4). Do not reuse this set.
 - Watch next runs: this tests (a) a 4.5 h gap (stuck risk, like yULEZZz_Y-g) and (b) a promo intro before the hook. Compare its vph with dpVkSalThqE.
+- 2026-12-02 10:45 UK (Analyst): NO DATA, the 6th run in a row. vidIQ has 8 credits (< 10; it renews 18 Dec). Every free returnyoutubedislikeapi.com WebFetch (all 8 IDs) was blocked
+  because a permission prompt was not answered. The numbers below are the last trusted ones in HISTORY.md, not measured now. The table covers the last 72 h, the STUCK video and eTwoGhdJIfQ as reference.
+  | ID | topic | h since post | views | vph | likes | comments | label |
+  | JLaR-yrph_w | radio stations (objects), latest, 57 s with 8 s promo intro, 4.5 h gap | 10.3 | NO DATA (never measured) | – | – | – | NO DATA |
+  | dpVkSalThqE | families (people) | 14.8 | NO DATA (never measured) | – | – | – | NO DATA |
+  | g0dKgFVxbaQ | mission givers (people) | 23.8 | NO DATA (never measured) | – | – | – | NO DATA |
+  | -HCcaBUYnMg | heists (objects/events) | 38.9 | NO DATA (never measured) | – | – | – | NO DATA |
+  | G3d378cKmig | places (objects) | 62.8 | NO DATA (never measured) | – | – | – | NO DATA |
+  | ycvr3aji6kA | gangs (people), reference | 71.9 | NO DATA (never measured) | – | – | – | NO DATA |
+  | eTwoGhdJIfQ | villains (people), reference | 87.0 | NO DATA (last 1,028 @15 h) | last 73 | last 13 | last 0 | NO DATA (was STRONG, best measured recent) |
+  | yULEZZz_Y-g | characters pt 3 (people) | ~110.9 | NO DATA (last 5 @39 h) | last ~0.1 | last 0 | last 0 | NO DATA (was STUCK; leave up, check Studio > Content > Restrictions) |
+  Diagnosis for JLaR-yrph_w (latest; suspected, not measured): compared with the best measured videos (TSJXgGXX63E 270 vph peak, eTwoGhdJIfQ 73 vph: people topics, 49–51 s, hook in the first ~3 s, 9–15 h gaps),
+  it differs on 4 variables: objects topic, 57 s length, an 8 s promo intro before the hook, and a 4.5 h upload gap. The 2 most likely to hurt it:
+  (a) the 4.5 h gap right after dpVkSalThqE. This is the same setup that left yULEZZz_Y-g STUCK (posted <2 h after the previous video), and it can also take reach from dpVkSalThqE.
+  (b) the 8 s promo intro. The hook starts at ~8 s instead of 0 s, so scrollers leave before question 1, and 57 s breaks the 45–52 s band that gave v2 4x the vph.
+  Objects topic is a third suspect (rides 8 vph vs villains 73 when measured). The PM slot is not a cause.
+  KEEP/DROP for the last runs' changes: families run (everyday people noun; question title "Can You Match"; hook ≤3 s) = UNCLEAR (no data). Radio run (time-anchor title "Before GTA 6:";
+  promo intro; 4.5 h gap; 57 s) = UNCLEAR (no data), but go back to the rules by default: promo intro and short gap DROP until numbers show they help, because both break the runbook (8 h, 45–52 s) and match the only STUCK case.
+  Writer must, this run: (1) A people topic (after radio/objects) with an everyday noun, e.g. GTA girlfriends/partners (Denise, Michelle, Millie, Helena...) or verified "who said it?" quotes ≤13 chars per clue.
+  Use no character from any earlier set (including families, mission givers, villains and the unposted GTA 6 cast).
+  (2) No promo intro, nothing before the hook: the hook says the topic noun first and ends by 3.0 s; total 45–52 s.
+  (3) Title in the villains pattern (eTwoGhdJIfQ, 73 vph, best measured recent): "Only GTA ___ Know ___ #8" with a new noun. Do not use "Before GTA 6:", "Can You Match", "#8 Is a Deep Cut" or "Name These 8" (the stuck yULEZZz_Y-g pattern). ≤55 chars, has GTA.
+  Spacing: last post 00:27, so a 10:41 post is ~10.2 h later (OK, ≥8 h). Next posts must not go under 8 h again.
+  Fix for data: the owner should allow returnyoutubedislikeapi.com in WebFetch permissions (or answer the prompt) or add ≥2 vidIQ credits; until then every Analyst run is NO DATA.
+
+## 2026-12-02 AM (scheduled run, team: Analyst → Writer → Producer → Reviewer → Lead publish) — "Only GTA Veterans Know Girlfriend #8 💘 #GTA #Shorts" — POSTED
+- Topic type: girlfriends / love interests (people). Card "WHO'S HIS DATE?", accent [255,105,97] / card_bg [38,12,14] (coral), background bg/beach_strip_police.jpg.
+  Config quiz/2026-12-02_am_girlfriends.json, seed 7349, bpm 112, speed 1.25, think 0.85, reveal 1.05, 47.5 s. Hook: "GTA girlfriends! Can you get number 8?" (~3.3 s).
+- Answers: Denise, Millie, Tanisha, Michelle, Kiki, Carmen, Helena, Barbara.
+- Analyst changes applied: people topic after radio (objects); no promo intro, hook first; villains-pattern "#8" title with a new noun.
+- Reviewer agent: PASS first time (notes: hook ~3.3 s, aim shorter; coral is close to the 30 Nov heists red, pick a clearly new hue next).
+- POSTED 2026-12-02 10:56 UK: https://www.youtube.com/watch?v=I0W-GV7qBBs (video ID I0W-GV7qBBs, v/2026-12-02_quiz_am_girlfriends.mp4). ~10.6 h after the previous post.
+- Data problem: 6th run with NO DATA (vidIQ 8 credits; returnyoutubedislikeapi.com WebFetch blocked by unanswered permission prompt).

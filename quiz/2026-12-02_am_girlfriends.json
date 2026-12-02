@@ -1,0 +1,26 @@
+{
+ "title": "GTA QUIZ",
+ "card": "WHO'S HIS DATE?",
+ "background": "bg/beach_strip_police.jpg",
+ "accent": [255, 105, 97],
+ "card_bg": [38, 12, 14],
+ "intro": "GTA girlfriends! Can you get number 8?",
+ "outro": "Comment your score!",
+ "voice": "am_michael",
+ "speed": 1.25,
+ "think": 0.85,
+ "reveal": 1.05,
+ "seed": 7349,
+ "bpm": 112,
+ "music_volume": 0.5,
+ "questions": [
+  {"answer": "Denise", "clues": ["Drive-bys", "Ganton local", "Fire rescue"]},
+  {"answer": "Millie", "clues": ["Gimp suit", "Croupier", "Heist keycard"]},
+  {"answer": "Tanisha", "clues": ["Chamberlain", "Doctor fiancé", "Franklin's ex"]},
+  {"answer": "Michelle", "clues": ["Monster truck", "Free repairs", "Driving class"]},
+  {"answer": "Kiki", "clues": ["Jealous type", "Clears stars", "Attorney"]},
+  {"answer": "Carmen", "clues": ["Health call", "Bohan nurse", "Dated Niko"]},
+  {"answer": "Helena", "clues": ["Ammu-Nation", "Flint farm", "Weapon shed"]},
+  {"answer": "Barbara", "clues": ["Arrest perk", "Police Ranger", "El Quebrados"]}
+ ]
+}
