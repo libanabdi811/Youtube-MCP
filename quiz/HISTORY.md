@@ -166,7 +166,11 @@
 - POSTED 2026-12-01 19:59 UK: https://www.youtube.com/watch?v=dpVkSalThqE (video ID dpVkSalThqE, v/2026-12-01_quiz_pm_families.mp4).
 - Data problem: 5th run with NO DATA (vidIQ 8 credits; returnyoutubedislikeapi.com WebFetch blocked by unanswered permission prompt; the Publisher's tracking fetch was skipped for the same reason).
 
-## 2026-12-02 ~00:30 UK (owner asked in chat for a full video to watch) — radio stations quiz — NOT POSTED (preview for the owner)
+## 2026-12-02 ~00:30 UK (owner asked in chat for a full video to watch) — radio stations quiz — POSTED on the owner's request
 - Topic type: radio stations (objects). Card "WHICH STATION?", accent [150,210,30] / card_bg [20,28,4] (lime), background bg/neon_motel_red_car.jpg. Config quiz/2026-12-02_preview_radio.json, seed 8113, 49.2 s.
 - Answers: Non-Stop-Pop, Flash FM, V-Rock, K-DST, Emotion 98.3, Radio X, Liberty Rock, Head Radio. Also a version with an 8 s free promo intro in front (57 s, too long for the quiz format).
-- Not reviewed by the Reviewer agent and not posted. Do not reuse this set in a scheduled run unless the owner asks to post it (then run the Reviewer first).
+- Owner then asked to upload it NOW (00:2x UK, only ~4.5 h after the 19:59 post; owner chose this over the 8 h rule) and chose the 57 s version with the promo intro (over the 45–52 s rule).
+- Title (viral-hooks-and-titles, ranked by hand, vidIQ 8 credits): "Before GTA 6: Name These 8 GTA Radio Stations 📻 #Shorts" (formula: time-anchor + list challenge). Backups: "GTA 6 Fans, Remember These Radio Stations? 📻", "POV: You Grew Up on GTA Radio Before GTA 6 📻".
+- Reviewer agent: PASS first time (all facts confirmed; note "Pop hits" shares "Pop" with Non-Stop-Pop on an EASY question).
+- POSTED 2026-12-02 00:27 UK: https://www.youtube.com/watch?v=JLaR-yrph_w (video ID JLaR-yrph_w, v/2026-12-02_quiz_radio_promo.mp4). Do not reuse this set.
+- Watch next runs: this tests (a) a 4.5 h gap (stuck risk, like yULEZZz_Y-g) and (b) a promo intro before the hook. Compare its vph with dpVkSalThqE.

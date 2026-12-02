@@ -159,3 +159,8 @@ Ideas next run (19 Nov = LAUNCH DAY): launch-day reaction skits; real critic sco
 - Backups: "POV: You Played Every GTA Before GTA 6 🎮 #GTA #Shorts" (POV) / "GTA 6 Is the Easy One. Name All 8 Games 🎮 #GTA #Shorts" (curiosity)
 - Thumbnail text: "NAME ALL 8?" Tags: GTA 6, GTA quiz, GTA games, GTA 2, Vice City Stories, GTA Online, gaming quiz, shorts
 - Why: names the newest and an old-school game in one line (wide age range + search terms), clear promise, honest; new pattern vs last 3 titles.
+
+## Hook + title for the 2026-12-02 00:27 radio stations quiz (JLaR-yrph_w, viral-hooks-and-titles, ranked by hand: vidIQ 8 credits)
+- Spoken hook: "8 GTA radio stations. Can you name them?" (after an 8 s promo intro). Title formula: time-anchor + list challenge — "Before GTA 6: Name These 8 GTA Radio Stations 📻 #Shorts".
+- Thumbnail text idea: "NAME THE STATION". Tags: GTA, GTA 6, GTA radio, GTA radio stations, GTA quiz, Vice City, San Andreas, Flash FM.
+- Why: nostalgia + GTA 6 search term; honest (all stations are pre-GTA 6).
